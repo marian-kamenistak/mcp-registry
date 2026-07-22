@@ -14,7 +14,7 @@ about:
 source:
   project: https://github.com/dynatrace-oss/dynatrace-mcp
   branch: main
-  commit: 35db4695ce24f19d5326edee5a86e9ba39e13f69
+  commit: 3d47013aa85ba7b28ce3192f7945bb1968b11349
 config:
   description: Configure the connection to Dynatrace
   secrets:
